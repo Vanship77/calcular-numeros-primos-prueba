@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcular Números Primos</title>
+    <style>
+        /* Estilo general */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #2b0040, #5e0acc, #9d4edd);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Contenedor del formulario */
+        form {
+            background: rgba(50, 0, 80, 0.85);
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(180, 0, 255, 0.5);
+            text-align: center;
+            width: 320px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            margin-bottom: 25px;
+            font-size: 2em;
+            background: linear-gradient(90deg, #e0aaff, #c77dff, #9d4edd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 10px rgba(157, 78, 221, 0.5);
+        }
+
+        label {
+            font-size: 1.1em;
+            color: #d8b4ff;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background-color: #3c0066;
+            color: white;
+            font-size: 1em;
+            outline: none;
+            box-shadow: inset 0 0 8px rgba(180, 0, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            box-shadow: 0 0 12px #d48cff, inset 0 0 8px rgba(180, 0, 255, 0.6);
+            transform: scale(1.03);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(90deg, #9d4edd, #7b2cbf, #5a189a);
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(157, 78, 221, 0.6);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(180, 0, 255, 0.8);
+        }
+
+        div {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<form action="calcularPrimos" method="get">
+    <h1>Calcular Números Primos</h1>
+    <label for="inicio">Inicio del Rango</label>
+    <div>
+        <input type="number" name="inicio" id="inicio" required>
+    </div>
+
+    <label for="fin">Fin del Rango</label>
+    <div>
+        <input type="number" name="fin" id="fin" required>
+    </div>
+
+    <button type="submit">Calcular Números</button>
+</form>
+
+</body>
+</html>
